@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Linking the external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Page title -->
+  <title>Navbar-Components</title>
+</head>
+<body>
+
+  <!-- Main container for the entire page -->
+  <div class="page__container">
+
+    <!-- Header section includes the main navigation bar -->
+     <header class="section1__header">
+
+      <!-- navbar is started, which contain the logo, links and a button (for smaller screens) -->
+        <nav class="section1__navbar">
+
+          <!-- Site logo with a styled component text -->
+          <div class="logo">CSS <span>Components</span></div>
+
+          <!-- Button for toggling the navigation menu on smaller screens. `aria-label` provides an accessible name for screen readers, `aria-expanded` indicates whether the menu is currently open or closed -->
+          <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+          
+          <!-- Navigation links -->
+          <ul class="navbar__links">
+            <li><a href="./index.html">Home</a></li>
+            
+            <!-- Dropdown menu for diffrent component categories -->
+            <li class="dropdown"><a href="#" class="dropdown__toggle">Components</a>
+              <ul class="dropdown__components">
+               <li><a href="./buttons.html">Buttons</a></li>
+               <li><a href="./cards.html">Cards</a></li>
+               <li><a href="./navbars.html">Navbars</a></li>
+              </ul>
+            </li>
+            <li><a href="">GitHub</a></li>
+          </ul>
+          
+        </nav>
+        <!-- Navigation bar ended -->
+      </header>
+      <!-- header section ended  -->
+
+      <!-- Main content section showing various navbar components -->
+      <section class="navbar__main">
+        <div class="main__h1"><h1>Navbar Components</h1></div>
+
+        <!-- Grid container holding all navbar cards -->
+        <div class="navbar__grid">
+
+          <!-- Each "navbar__card" below represents a different styled navbar -->
+
+          <!-- Minimal navbar -->
+          <div class="navbar__card">
+            <h3>Minimal Navbar</h3>
+            <div class="navbar__preview">
+              <nav class="minimal">
+                <div>Logo</div>
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Services</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <button class="copy__btn" data-target="btn21">Copy HTML+CSS</button>
+            <textarea id="btn21" class="code__snippet" readonly>
+<!-- HTML -->
+<nav class="minimal">
+  <div>Logo</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+/* CSS */
+.minimal {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.minimal ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.minimal ul li a {
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.minimal ul li a:hover {
+  background: #eee;
+}
+
+
+            </textarea>
+
+          </div>
+
+          <!-- Dark navbar -->
+          <div class="navbar__card">
+            <h3>Dark Navbar</h3>
+            <div class="navbar__preview">
+              <nav class="dark">
+                <div>Logo</div>
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Services</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <button class="copy__btn" data-target="btn22">Copy HTML+CSS</button>
+            <textarea id="btn22" class="code__snippet" readonly>
+<!-- HTML -->
+<nav class="dark">
+  <div>Logo</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+/* CSS */
+.dark {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #222;
+  color: white;
+}
+
+.dark ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.dark ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.dark ul li a:hover {
+  background: #444;
+}
+
+
+            </textarea>
+
+          </div>
+          
+          <!-- Gradient navbar -->
+          <div class="navbar__card">
+            <h3>Gradient Navbar</h3>
+            <div class="navbar__preview">
+              <nav class="gradient">
+                <div>Logo</div>
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Shop</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <button class="copy__btn" data-target="btn23">Copy HTML+CSS</button>
+            <textarea id="btn23" class="code__snippet" readonly>
+<!-- HTML -->
+<nav class="gradient">
+  <div>Logo</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Shop</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+/* CSS */
+.gradient {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(45deg, #ff7e5f, #feb47b);
+  color: white;
+}
+
+.gradient ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.gradient ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.gradient ul li a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+
+            </textarea>
+
+          </div>
+
+          <!-- Glassmorphism navbar -->
+          <div class="navbar__card">
+            <h3>Glassmorphism Navbar</h3>
+            <div class="navbar__preview">
+              <nav class="glass">
+                <div>Logo</div>
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">Gallery</a></li>
+                  <li><a href="#">Services</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <button class="copy__btn" data-target="btn24">Copy HTML+CSS</button>
+            <textarea id="btn24" class="code__snippet" readonly>
+<!-- HTML -->
+<nav class="glass">
+  <div>Logo</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Gallery</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+/* CSS */
+.glass {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.glass ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.glass ul li a {
+  color: #333;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.glass ul li a:hover {
+  background: rgba(0, 0, 0,0.3);
+}
+
+
+            </textarea>
+
+          </div>
+
+          <!-- Pill links navbar -->
+          <div class="navbar__card">
+            <h3>Pill Links Navbar</h3>
+            <div class="navbar__preview">
+              <nav class="pill">
+                <div>Logo</div>
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Services</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <button class="copy__btn" data-target="btn25">Copy HTML+CSS</button>
+            <textarea id="btn25" class="code__snippet" readonly>
+<!-- HTML -->
+<nav class="pill">
+  <div>Logo</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+/* CSS */
+.pill {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.pill ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.pill ul li a {
+  color: #333;
+  background: #eee;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.pill ul li a:hover {
+  background: #ddd;
+}
+
+
+            </textarea>
+
+          </div>
+
+          <!-- Underline on hover navbar -->
+          <div class="navbar__card">
+            <h3>Underline on Hover Navbar</h3>
+            <div class="navbar__preview">
+              <nav class="underline">
+                <div>Logo</div>
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Work</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <button class="copy__btn" data-target="btn26">Copy HTML+CSS</button>
+            <textarea id="btn26" class="code__snippet" readonly>
+<!-- HTML -->
+<nav class="underline">
+  <div>Logo</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Work</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+/* CSS */
+.underline {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.underline ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.underline ul li a {
+  position: relative;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.underline ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0px;
+  height: 3px;
+  background: #222;
+  transition: 0.3s;
+}
+
+.underline a:hover::after {
+  width: 100%;
+}
+
+
+
+            </textarea>
+
+          </div>
+
+          <!-- Space out navbar -->
+          <div class="navbar__card">
+            <h3>Space Out Navbar</h3>
+            <div class="navbar__preview">
+              <nav class="spaceout">
+                <div>Logo</div>
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <button class="copy__btn" data-target="btn27">Copy HTML+CSS</button>
+            <textarea id="btn27" class="code__snippet" readonly>
+<!-- HTML -->
+<nav class="spaceout">
+  <div>Logo</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+/* CSS */
+.spaceout {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: whitesmoke;
+  border-bottom: 2px solid #ddd;
+}
+
+.spaceout ul {
+  list-style: none;
+  display: flex;
+  gap: 90px;
+  margin: 0;
+  padding: 0;
+}
+
+.spaceout ul li a {
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+
+            </textarea>
+
+          </div>
+
+          <!-- Bold & Hover navbar -->
+          <div class="navbar__card">
+            <h3>Bold & Hover Navbar</h3>
+            <div class="navbar__preview">
+              <nav class="bold">
+                <div>Logo</div>
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Services</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <button class="copy__btn" data-target="btn28">Copy HTML+CSS</button>
+            <textarea id="btn28" class="code__snippet" readonly>
+<!-- HTML -->
+<nav class="bold">
+  <div>Logo</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+/* CSS */
+.bold {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #333;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  color: white;
+}
+
+.bold ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.bold ul li a {
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+  color: white;
+}
+
+.bold ul li a:hover {
+  color: yellow;
+}
+
+            </textarea>
+
+          </div>
+
+          <!-- Center navbar -->
+          <div class="navbar__card">
+            <h3>Center Navbar</h3>
+            <div class="navbar__preview">
+              <nav class="center">
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Services</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <button class="copy__btn" data-target="btn29">Copy HTML+CSS</button>
+            <textarea id="btn29" class="code__snippet" readonly>
+<!-- HTML -->
+<nav class="center">
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+/* CSS */
+.center {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #5194ec;
+}
+
+.center ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.center ul li a {
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+  color: white;
+}
+
+.center ul li a:hover {
+  color: yellow;
+}
+
+
+            </textarea>
+
+          </div>
+
+          <!-- Button Style navbar -->
+          <div class="navbar__card">
+            <h3>Button Style Navbar</h3>
+            <div class="navbar__preview">
+              <nav class="btn__style">
+                <div>Logo</div>
+                <ul>
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">Login</a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <button class="copy__btn" data-target="btn30">Copy HTML+CSS</button>
+            <textarea id="btn30" class="code__snippet" readonly>
+<!-- HTML -->
+<nav class="btn__style">
+  <div>Logo</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Login</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+/* CSS */
+.btn__style {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.btn__style ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.btn__style ul li a {
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+  color: white;
+  background: red;
+}
+
+.btn__style ul li a:hover {
+  background: #e60000;
+}
+
+
+
+            </textarea>
+
+          </div>
+          
+
+
+
+        </div>
+
+        <!-- End of navbar cards grid -->
+
+
+      </section>
+      <!-- End of main navbar section -->
+
+  </div>
+
+
+  <!-- Link to external JavaScript file (deferred until DOM Loaded) -->
+  <script src="index.js" defer></script>
+</body>
+</html>

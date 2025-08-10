@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Linking the external CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Page title -->
+  <title>Cards-Components</title>
+</head>
+<body>
+  <!-- Main container for the entire page -->
+  <div class="page__container">
+
+    <!-- Header section includes the main navigation bar -->
+     <header class="section1__header">
+
+      <!-- navbar is started, which contain the logo, links and a button (for smaller screens) -->
+        <nav class="section1__navbar">
+
+          <!-- Site logo with a styled component text -->
+          <div class="logo">CSS <span>Components</span></div>
+
+          <!-- Button for toggling the navigation menu on smaller screens. `aria-label` provides an accessible name for screen readers, `aria-expanded` indicates whether the menu is currently open or closed -->
+          <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+          
+
+          <!-- Navigation links -->
+          <ul class="navbar__links">
+            <li><a href="./index.html">Home</a></li>
+
+
+            <!-- Dropdown menu for diffrent component categories -->
+            <li class="dropdown"><a href="#" class="dropdown__toggle">Components</a>
+              <ul class="dropdown__components">
+               <li><a href="./buttons.html">Buttons</a></li>
+               <li><a href="./cards.html">Cards</a></li>
+               <li><a href="./navbars.html">Navbars</a></li>
+              </ul>
+            </li>
+            <li><a href="">GitHub</a></li>
+          </ul>
+
+        </nav>
+        <!-- Navigation bar ended -->
+      </header>
+      <!-- header section ended  -->
+
+
+      <!-- Main content section showing various card components -->
+      <section class="cards__main">
+        <div class="main__h1"><h1>Cards Components</h1></div>
+
+        <!-- Grid container holding all cards -->
+        <div class="cards__grid">
+
+          <!-- Each "card__container" below represents a different styled card -->
+
+          <!-- Minimalist Card -->
+           <div class="card__container">
+            <h3>Minimalist Card</h3>
+            <div class="card__preview">
+              <div class="card__minimalist">
+                <h3>Minimalist Card</h3>
+                <p>This is a simple, clean card with subtle borders</p>
+              </div>
+            </div>
+            <button class="copy__btn" data-target="btn11">Copy HTML+CSS</button>
+            <textarea id="btn11" class="code__snippet" readonly>
+<!-- HTML -->
+<div class="card__minimalist">
+  <h3>Minimalist Card</h3>
+  <p>This is a simple, clean card with subtle borders</p>
+</div>
+
+/* CSS */
+.card__minimalist {
+  width: 250px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  font-family: sans-serif;
+  border-radius: 6px;
+}
+            </textarea>
+
+
+           </div>
+
+           <!-- Hover Shadow Card -->
+           <div class="card__container">
+            <h3>Hover Shadow Card</h3>
+            <div class="card__preview">
+              <div class="card__shadow">
+                <h3>Hover Shadow Card</h3>
+                <p>Hover to see the shadow effect</p>
+              </div>
+            </div>
+            <button class="copy__btn" data-target="btn12">Copy HTML+CSS</button>
+            <textarea id="btn12" class="code__snippet" readonly>
+<!-- HTML -->
+<div class="card__shadow">
+  <h3>Hover Shadow Card</h3>
+  <p>Hover to see the shadow effect</p>
+</div>
+
+/* CSS */
+.card__shadow {
+  height: 280px;
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  transition: box-shadow 0.3s ease;
+  border: 1px solid #eee;
+  font-family: sans-serif;
+}
+.card__shadow:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+            </textarea>
+
+
+           </div>
+
+           <!-- Gradient Card -->
+           <div class="card__container">
+            <h3>Gradient Card</h3>
+            <div class="card__preview">
+              <div class="card__gradient">
+                <h3>Gradient Card</h3>
+                <p>Background uses a linear gradient</p>
+              </div>
+            </div>
+            <button class="copy__btn" data-target="btn13">Copy HTML+CSS</button>
+            <textarea id="btn13" class="code__snippet" readonly>
+<!-- HTML -->
+<div class="card__gradient">
+  <h3>Gradient Card</h3>
+  <p>Background uses a linear gradient</p>
+</div>
+
+/* CSS */
+.card__gradient {
+  height: 280px;
+  width: 250px;
+  padding: 20px;
+  color: white;
+  font-family: sans-serif;
+  border-radius: 8px;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+            </textarea>
+
+
+           </div>
+
+           <!-- Gradient Border Card -->
+           <div class="card__container">
+            <h3>Gradient Border Card</h3>
+            <div class="card__preview">
+              <div class="card__border">
+                <h3>Gradient Border Card</h3>
+                <p>Beautiful animated gradient border with hover effects</p>
+                <button>Click Me</button>
+              </div>
+            </div>
+            <button class="copy__btn" data-target="btn14">Copy HTML+CSS</button>
+            <textarea id="btn14" class="code__snippet" readonly>
+<!-- HTML -->
+<div class="card__border">
+  <h3>Gradient Border Card</h3>
+  <p>Beautiful animated gradient border with hover effects</p>
+</div>
+
+/* CSS */
+.card__border {
+  height: 280px;
+  width: 280px;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  border: 3px solid transparent;
+  background: linear-gradient(white, white) padding-box, linear-gradient(135deg, #f093fb, #f5576c) border-box;
+}
+
+.card__border:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card__border button {
+  margin-top: 120px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #6e8efb, #a777e3);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.card__border button:hover {
+  background: linear-gradient(135deg, #a777e3, #6e8efb);
+  transform: scale(1.05);
+}
+
+
+            </textarea>
+
+
+           </div>
+
+           <!-- 3d Flip Card -->
+           <div class="card__container">
+            <h3>3D Flip Card</h3>
+            <div class="card__preview">
+              <div class="card__flip">
+                <div class="inner">
+                  <div class="front">
+                    <h3>Flip Card</h3>
+                    <p>Hover to revel the back!</p>
+                  </div>
+                  <div class="back">
+                    <h3>Back Side</h3>
+                    <p>Surprise! Here's the hidden content</p>
+                  </div>
+                </div>
+              </div>           
+            </div>
+            <button class="copy__btn" data-target="btn15">Copy HTML+CSS</button>
+            <textarea id="btn15" class="code__snippet" readonly>
+<!-- HTML -->
+<div class="card__flip">
+  <div class="inner">
+    <div class="front">
+      <h3>Flip Card</h3>
+      <p>Hover to revel the back!</p>
+    </div>
+    <div class="back">
+      <h3>Back Side</h3>
+      <p>Surprise! Here's the hidden content</p>
+    </div>
+  </div>
+</div>
+
+/* CSS */
+.card__flip {
+  height: 280px;
+  width: 280px;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  perspective: 1000px;
+}
+
+.card__flip:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card__flip:hover .inner {
+  transform: rotateY(180deg);
+}
+
+.card__flip .inner {
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  position: relative;
+}
+
+.card__flip .front, .card__flip .back {
+  position: absolute;
+  width: 100%;
+  backface-visibility: hidden;
+  border-radius: 15px;
+  padding: 20px;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.card__flip .front {
+  background: white;
+}
+
+.card__flip .back {
+  background: #333;
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.card__flip .back p {
+  color: #333;
+}
+
+
+            </textarea>
+
+
+           </div>
+
+           <!-- Floating Element Card -->
+           <div class="card__container">
+            <h3>Floating Element Card</h3>
+            <div class="card__preview">
+              <div class="card__floating">
+                <div class="circle1"></div>
+                <div class="circle2"></div>
+                <h3>Animated Background</h3>
+                <p>This card has animated floating shapes for decoration</p>
+              </div>
+            </div>
+            <button class="copy__btn" data-target="btn16">Copy HTML+CSS</button>
+            <textarea id="btn16" class="code__snippet" readonly>
+<!-- HTML -->
+<div class="card__floating">
+  <div class="circle1"></div>
+  <div class="circle2"></div>
+  <h3>Animated Background</h3>
+  <p>This card has animated floating shapes for decoratio</p>
+</div>
+
+/* CSS */
+.card__floating {
+  height: 280px;
+  width: 280px;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card__floating:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.circle1 {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  opacity: 0.1;
+  animation: float 6s infinite ease-in-out;
+  background: #ff6a00;
+  top: -20px;
+  right: -20px;
+}
+
+.circle2 {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  opacity: 0.1;
+  animation: float 6s infinite ease-in-out;
+  background: #0077ff;
+  bottom: -20px;
+  left: -20px;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(20px); }
+}
+
+
+            </textarea>
+
+
+           </div>
+
+           <!-- Button Card -->
+           <div class="card__container">
+            <h3>Button Card</h3>
+            <div class="card__preview">
+              <div class="card__button">
+                <h3>Button Card</h3>
+                <p>Looks like a clickable button</p>
+              </div>
+            </div>
+            <button class="copy__btn" data-target="btn17">Copy HTML+CSS</button>
+            <textarea id="btn17" class="code__snippet" readonly>
+<!-- HTML -->
+<div class="card__button">
+  <h3>Button Card</h3>
+  <p>Looks like a clickable button</p>
+</div>
+
+/* CSS */
+.card__button {
+  height: 280px;
+  width: 250px;
+  padding: 20px;
+  font-family: sans-serif;
+  border: none;
+  border-radius: 8px;
+  background-color: #4caf50;
+  color: white;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+.card__button:hover {
+  transform: scale(1.03);
+}
+            </textarea>
+
+
+           </div>
+
+           <!-- Pulsing Glow Card -->
+           <div class="card__container">
+            <h3>Pulsing Glow Card</h3>
+            <div class="card__preview">
+              <div class="card__glow">
+                <h3>Pulsing Glow Card</h3>
+                <p>This card has a glowing animated border that pulses</p>
+              </div>
+            </div>
+            <button class="copy__btn" data-target="btn18">Copy HTML+CSS</button>
+            <textarea id="btn18" class="code__snippet" readonly>
+<!-- HTML -->
+<div class="card__glow">
+  <h3>Pulsing Glow Card</h3>
+  <p>This card has a glowing animated border that pulses</p>
+</div>
+
+/* CSS */
+.card__glow {
+  height: 280px;
+  width: 280px;
+  padding: 20px;
+  border-radius: 15px;
+  font-family: sans-serif;
+  background: #121212;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.card__glow::before {
+  content: "";
+  position: absolute;
+  top: -2px; left: -2px; right: -2px; bottom: -2px;
+  background: linear-gradient(45deg, #ff00cc, #3333ff, #00ffcc, #ffcc00);
+  background-size: 400% 400%;
+  border-radius: 15px;
+  z-index: -1;
+  animation: pulseBorder 6s infinite ease;
+}
+
+@keyframes pulseBorder {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+            </textarea>
+
+
+           </div>
+
+           <!-- Slide Card -->
+           <div class="card__container">
+            <h3>slide Card</h3>
+            <div class="card__preview">
+              <div class="card__slide">
+                <div class="slide__content">
+                  <h3>Slide Reveal</h3>
+                  <p>Hover to slide in a secret message!</p>
+                </div>
+              </div>
+            </div>
+            <button class="copy__btn" data-target="btn19">Copy HTML+CSS</button>
+            <textarea id="btn19" class="code__snippet" readonly>
+<!-- HTML -->
+<div class="card__slide">
+  <div class="slide__content">
+    <h3>Slide Reveal</h3>
+    <p>Hover to slide in a secret message!</p>
+  </div>
+</div>
+
+/* CSS */
+.card__slide {
+  width: 280px;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #f2f2f2;
+  position: relative;
+  font-family: sans-serif;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.slide__content {
+  padding: 20px;
+  height: 100%;
+  background: white;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  transition: top 0.5s ease;
+}
+
+.card__slide:hover .slide__content {
+  top: 0;
+}
+
+            </textarea>
+
+
+           </div>
+
+           <!-- Ripple Effect Card -->
+           <div class="card__container">
+            <h3>Ripple Effect Card</h3>
+            <div class="card__preview">
+              <div class="card__ripple">
+                <h3>Ripple Effect Card</h3>
+                <p>Click the card to see a pure CSS ripple effect</p>
+              </div>
+            </div>
+            <button class="copy__btn" data-target="btn20">Copy HTML+CSS</button>
+            <textarea id="btn20" class="code__snippet" readonly>
+<!-- HTML -->
+<div class="card__ripple">
+  <h3>Ripple Effect Card</h3>
+  <p>Click the card to see a pure CSS ripple effect</p>
+</div>
+
+/* CSS */
+.card__ripple {
+  height: 280px;
+  width: 280px;
+  padding: 20px;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  font-family: sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+.card__ripple::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  width: 200%;
+  height: 200%;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  transition: transform 0.6s ease;
+  z-index: 0;
+}
+
+.card__ripple:active::after {
+  transform: translate(-50%, -50%) scale(1);
+  transition: transform 0s;
+}
+            </textarea>
+
+
+           </div>
+           
+        </div>
+        <!-- End of cards grid -->
+
+
+      </section>
+      <!-- End of main card section -->
+
+
+  </div>
+
+
+  <!-- Link to external JavaScript file (deferred until DOM Loaded) -->
+  <script src="index.js" defer></script>
+</body>
+</html>

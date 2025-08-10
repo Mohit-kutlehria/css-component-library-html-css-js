@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Linking the external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Page title -->
+  <title>css-components-library</title>
+</head>
+<body>
+  <!-- Main container for the entire page -->
+  <div class="container">
+
+    <!-- Start Section1 -->
+    <div class="section1">
+
+      <!-- Start of the Section1 header, which contain a navigation bar and a main content section -->
+      <header class="section1__header">
+
+        <!-- navbar is started, which contain the logo, links and a button (for smaller screens) -->
+        <nav class="section1__navbar">
+
+          <!-- Site logo with a styled component text -->
+          <div class="logo">CSS <span>Components</span></div>
+          
+          <!-- Button for toggling the navigation menu on smaller screens. `aria-label` provides an accessible name for screen readers, `aria-expanded` indicates whether the menu is currently open or closed -->
+          <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+          <!-- Navigation links -->
+          <ul class="navbar__links">
+            <li><a href="./index.html">Home</a></li>
+
+            <!-- Dropdown menu for diffrent component categories -->
+            <li class="dropdown"><a href="#" class="dropdown__toggle">Components</a>
+              <ul class="dropdown__components">
+               <li><a href="./buttons.html">Buttons</a></li>
+               <li><a href="./cards.html">Cards</a></li>
+               <li><a href="./navbars.html">Navbars</a></li>
+              </ul>
+            </li>
+            <li><a href="">GitHub</a></li>
+          </ul>
+        </nav>
+        <!-- Navigation bar ended -->
+      </header>
+      <!-- header section ended  -->
+
+       <!-- Section main is started -->
+      <section class="main">
+
+        <!-- Main content container -->
+        <div class="main__content">
+          <h1>Build Beautiful UI Fast</h1>
+          <p>Create reusable, elegant components with our CSS library.</p>
+          <a href="#section2" class="main__btn">Get Started</a>
+        </div>
+        <!-- End of main content container -->
+
+      </section>
+      <!-- End of Section main -->
+
+    </div>
+    <!-- End of section1 -->
+
+    <!-- Starting of the section2 -->
+    <div id="section2" class="section2">
+      <h2>Popular Components</h2>
+
+      <!-- Section2 component grid -->
+      <div class="component__grid">
+
+        <!-- Section2 component cards -->
+        <div class="component__card">
+          <h3>Buttons</h3>
+          <p>Various button styles for different use cases</p>
+          <a href="./buttons.html">Explore</a>
+        </div>
+         <div class="component__card">
+          <h3>Cards</h3>
+          <p>Responsive cards with hover effects and shadows</p>
+          <a href="./cards.html">Explore</a>
+        </div>
+         <div class="component__card">
+          <h3>Navbars</h3>
+          <p>Flexible navbar styles for headers</p>
+          <a href="./navbars.html">Explore</a>
+        </div>
+
+      </div>
+      <!-- End of section2 component grid -->
+    </div>
+    <!-- End of section2 -->
+
+  </div>
+  <!-- End of main container -->
+
+
+  <!-- Link to external JavaScript file ( deferred until DOM Loaded) -->
+  <script src="index.js" defer></script>
+</body>
+</html>

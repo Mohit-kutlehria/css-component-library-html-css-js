@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Linking the external stylesheet -->
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Page title -->
+  <title>Button-Components</title>
+</head>
+<body>
+  <!-- Main container for the entire page -->
+  <div class="Page__container">
+
+    <!-- Header section includes the main navigation bar -->
+     <header class="section1__header">
+
+      <!-- navbar is started, which contain the logo, links and a button (for smaller screens) -->
+        <nav class="section1__navbar">
+
+          <!-- Site logo with a styled component text -->
+          <div class="logo">CSS <span>Components</span></div>
+          
+          <!-- Button for toggling the navigation menu on smaller screens. `aria-label` provides an accessible name for screen readers, `aria-expanded` indicates whether the menu is currently open or closed -->
+          <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+          
+          <!-- Navigation links -->
+          <ul class="navbar__links">
+            <li><a href="./index.html">Home</a></li>
+
+            <!-- Dropdown menu for diffrent component categories -->
+            <li class="dropdown"><a href="#" class="dropdown__toggle">Components</a>
+              <ul class="dropdown__components">
+               <li><a href="./buttons.html">Buttons</a></li>
+               <li><a href="./cards.html">Cards</a></li>
+               <li><a href="./navbars.html">Navbars</a></li>
+              </ul>
+            </li>
+            <li><a href="">GitHub</a></li>
+          </ul>
+        </nav>
+        <!-- Navigation bar ended -->
+      </header>
+      <!-- header section ended  -->
+
+      <!-- Main content section showing various button components -->
+      <section class="buttons__main">
+        <div class="main__h1"><h1>Buttons Components</h1></div>
+
+        <!-- Grid container holding all button cards -->
+        <div class="buttons__grid">
+
+          <!-- Each "button__card" below represents a different styled button -->
+
+          <!-- Primary Button -->
+          <div class="button__card">
+            <h3>Primary Button</h3>
+            <div class="button__preview">
+              <button class="btn__primary">Primary</button>
+            </div>
+            <button class="copy__btn" data-target="btn1">Copy HTML+CSS</button>
+            <textarea id="btn1" class="code__snippet" readonly>
+<!-- HTML -->
+<button class="btn__primary">Primary</button>
+
+/* CSS */
+.btn__primary {
+  background-color: #5194ec;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+            </textarea>
+
+          </div>
+
+          <!-- Outline Button -->
+          <div class="button__card">
+            <h3>Outline Button</h3>
+            <div class="button__preview">
+              <button class="btn__outline">Outline</button>
+            </div>
+            <button class="copy__btn" data-target="btn2">Copy HTML+CSS</button>
+            <textarea id="btn2" class="code__snippet" readonly>
+<!-- HTML -->
+<button class="btn__outline">Outline</button>
+
+/* CSS */
+.btn__outline {
+  border: 2px solid #5194ec;
+  background: transparent;
+  color: #5194ec;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+            </textarea>
+
+          </div>
+          <!-- Gradient Button -->
+          <div class="button__card">
+            <h3>Gradient Button</h3>
+            <div class="button__preview">
+              <button class="btn__gradient">Gradient</button>
+            </div>
+            <button class="copy__btn" data-target="btn3">Copy HTML+CSS</button>
+            <textarea id="btn3" class="code__snippet" readonly>
+<!-- HTML -->
+<button class="btn__gradient">Gradient</button>
+
+/* CSS */
+.btn__gradient {
+  background: linear-gradient(to right, #5194ec, #36d1dc);
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+            </textarea>
+
+          </div>
+          <!-- Rounded Button -->
+          <div class="button__card">
+            <h3>Rounded Button</h3>
+            <div class="button__preview">
+              <button class="btn__rounded">Rounded</button>
+            </div>
+            <button class="copy__btn" data-target="btn4">Copy HTML+CSS</button>
+            <textarea id="btn4" class="code__snippet" readonly>
+<!-- HTML -->
+<button class="btn__rounded">Rounded</button>
+
+/* CSS */
+.btn__rounded {
+  background-color: #5194ec;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+            </textarea>
+
+          </div>
+          <!-- Hover Button -->
+          <div class="button__card">
+            <h3>Hover Button</h3>
+            <div class="button__preview">
+              <button class="btn__hover">Hover</button>
+            </div>
+            <button class="copy__btn" data-target="btn5">Copy HTML+CSS</button>
+            <textarea id="btn5" class="code__snippet" readonly>
+<!-- HTML -->
+<button class="btn__hover">Hover</button>
+
+/* CSS */
+.btn__hover {
+  background: none;
+  border: none;
+  color: #6c757d;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn__hover:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+
+            </textarea>
+
+          </div>
+          <!-- Slide Button -->
+          <div class="button__card">
+            <h3>Slide Button</h3>
+            <div class="button__preview">
+              <button class="btn__slide">Hover Me</button>
+            </div>
+            <button class="copy__btn" data-target="btn6">Copy HTML+CSS</button>
+            <textarea id="btn6" class="code__snippet" readonly>
+<!-- HTML -->
+<button class="btn__slide">Hover Me</button>
+
+/* CSS */
+.btn__slide {
+  position: relative;
+  padding: 14px 28px;
+  background: #6200ea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+.btn__slide::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: #3700b3;
+  transition: left 0.3s ease;
+  z-index: 0;
+}
+.btn__slide:hover::before {
+  left: 0;
+}
+.btn__slide:hover {
+  color: #fff;
+}
+
+
+            </textarea>
+
+          </div>
+          <!-- Ripple Button -->
+          <div class="button__card">
+            <h3>Ripple Button</h3>
+            <div class="button__preview">
+              <button class="btn__ripple">Click Me</button>
+            </div>
+            <button class="copy__btn" data-target="btn7">Copy HTML+CSS</button>
+            <textarea id="btn7" class="code__snippet" readonly>
+<!-- HTML -->
+<button class="btn__ripple">Click Me</button>
+
+/* CSS */
+.btn__ripple {
+  position: relative;
+  overflow: hidden;
+  padding: 14px 28px;
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn__ripple::after {
+  content: "";
+  position: absolute;
+  width: 300%;
+  height: 300%;
+  top: 50%;
+  left: 50%;
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%) scale(0);
+  border-radius: 50%;
+  transition: transform 0.6s ease-out;
+}
+
+.btn__ripple:active::after {
+  transform: translate(-50%, -50%) scale(1);
+  transition: 0s;
+}
+
+
+            </textarea>
+
+          </div>
+          <!-- 3D Button -->
+          <div class="button__card">
+            <h3>3D Button</h3>
+            <div class="button__preview">
+              <button class="btn__3d">3D Button</button>
+            </div>
+            <button class="copy__btn" data-target="btn8">Copy HTML+CSS</button>
+            <textarea id="btn8" class="code__snippet" readonly>
+<!-- HTML -->
+<button class="btn__3d">3D Button</button>
+
+/* CSS */
+.btn__3d {
+  background-color: #ffc107;
+  border: none;
+  padding: 12px 24px;
+  color: #000;
+  box-shadow: 0 4px #c69500;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn__3d:active {
+  box-shadow: 0 2px #c69500;
+  transform: translateY(2px);
+}
+
+            </textarea>
+
+          </div>
+          <!-- Glowing Button -->
+          <div class="button__card">
+            <h3>Glowing Button</h3>
+            <div class="button__preview">
+              <button class="btn__glowing">Glowing</button>
+            </div>
+            <button class="copy__btn" data-target="btn9">Copy HTML+CSS</button>
+            <textarea id="btn9" class="code__snippet" readonly>
+<!-- HTML -->
+<button class="btn__glowing">Glowing</button>
+
+/* CSS */
+.btn__glowing {
+  background-color: #111;
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.btn__glowing::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, #ff00c8, #00ffe7, #ff00c8);
+  animation: glow 2s linear infinite;
+  z-index: -1;
+  filter: blur(8px);
+}
+
+@keyframes glow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+            </textarea>
+
+          </div>
+          <!-- Animated Button -->
+          <div class="button__card">
+            <h3>Animated Button</h3>
+            <div class="button__preview">
+              <button class="btn__animated">Hover Me</button>
+            </div>
+            <button class="copy__btn" data-target="btn10">Copy HTML+CSS</button>
+            <textarea id="btn10" class="code__snippet" readonly>
+<!-- HTML -->
+<button class="btn__animated">Hover Me</button>
+
+/* CSS */
+.btn__animated {
+  background-color: #6f42c1;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn__animated:hover {
+  transform: scale(1.05);
+  background-color: #5a32a3;
+}
+
+            </textarea>
+
+          </div>
+
+        </div>
+        <!-- End of button cards grid -->
+
+      </section>
+      <!-- End of main button section -->
+
+
+  </div>
+
+  <!-- Link to external JavaScript file (defeered until DOM Loaded) -->
+  <script src="./index.js" defer></script>
+</body>
+</html>
